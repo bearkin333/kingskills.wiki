@@ -119,6 +119,7 @@ New run exp formula
 * Gain small flat experience while walking
 * Gain increased% experience from weight of cart you're carrying
 * Gain increased% experience when under movespeed slows (swamp, water, tar)
+
 New effect: Your movespeed is decreased by how much weight you're carrying
 
 Up to 20% as you approach max encumberance
@@ -134,6 +135,7 @@ New Levelup effects:
 New Jump exp formula
 * gain flat exp every time you jump (same as base exp formula)
 * gain experience every time you hit the ground based on how far you fell
+
 New Levelup effects:
 * Larger overall increase
 * decreases stamina cost on levelup
@@ -153,13 +155,11 @@ Change to Weapon Experience Formula
 
 +modifed exp by tier of tool
 
-+Gain flat exp per lumber picked up off the ground - prevent exploit with dropping and re picking up
-
 New Levelup effects:
 * Increase (larger) damage dealt to trees
 * Increased wood drop from trees
 * Lower weapon durability drop
-* Decrease stamina cost
+* Stamina rebate for hitting a tree with an axe
 
 # New Skills
 
@@ -185,6 +185,7 @@ widens wind margin
 exp gained by
 * placing structures
 * repairing structures (based on repair amount)
+
 increased crafting speed
 
 decrease stamina use by hammer
@@ -199,6 +200,7 @@ better part health
 exp gained by
 * cooking food
 * having your food be eaten
+
 increases food stamina and health gain
 
 increases food length
@@ -207,12 +209,12 @@ decreases material costs
 
 ## Two Handed
 Weapon Experience Formula
+
 +experience when you get hit with 2 handed weapon out
-Increases armor
 
-Decreases movespeed malus
-
-increases base health
+* Increases armor
+* Decreases movespeed malus
+* increases base health
 
 ## Agriculture
 gain experience for harvesting berries and crops
