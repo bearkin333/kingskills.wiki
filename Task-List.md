@@ -4,7 +4,7 @@
 - [x] change skill experience gain for every other base skill
 - [x] change effects for run, jump, swim
 - [x] add UI elements to display detailed effects
-- [ ] fix bonus experience for spears, polearms, and bows
+- [x] fix bonus experience for spears, polearms, and bows
 - [ ] plan and implement effects for stealth
 - [ ] convert all consts to configs and do some taste testing
 - [ ] change effects for wood cutting, blocking
