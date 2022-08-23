@@ -1,6 +1,6 @@
 # Priority List
 
-- [ ] change skill experience for all weapons
+- [x] change skill experience for all weapons
 - [ ] change skill experience gain for every other base skill
 - [ ] change effects for run, jump, swim
 - [ ] add UI elements to display detailed effects
