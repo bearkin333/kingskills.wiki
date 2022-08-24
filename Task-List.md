@@ -6,7 +6,7 @@
 - [x] add UI elements to display detailed effects
 - [x] fix bonus experience for spears, polearms, and bows
 - [ ] plan and implement effects for stealth
-- [ ] convert all consts to configs and do some taste testing
+- [x] convert all consts to configs and do some taste testing
 - [ ] change effects for wood cutting, blocking
 - [ ] change effects for all weapons
 - [ ] add UX to display experience numbers
