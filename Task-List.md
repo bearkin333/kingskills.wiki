@@ -16,10 +16,10 @@
 - [x] Sneak vision cone adjustments
 - [x] Debug and function test all 200 something possible variables
 - [x] add mining skill
+- [x] add UX to display experience numbers
 
 # Future tasks
-- [ ] add UX to display experience numbers
-- [ ] implement perk system for weapons
-- [ ] implement perk system for other skills
-- [ ] add heavy weapons skill
-- [ ] add sailing, then building, then agriculture, then cooking
+- [ ] big taste test
+- [ ] implement perk system for weapons and other skills
+- [ ] implement prestige system
+- [ ] add heavy weapons skill, sailing, then building, then agriculture, then cooking
