@@ -9,18 +9,16 @@
 - [x] convert all consts to configs and do some taste testing
 - [x] change effects for wood cutting, blocking
 - [x] change effects for all weapons
-
-# REMAINING EFFECTS NEEDED: 
-- [ ] Polearm Bonus Exp
-- [ ] Polearm Armor
-- [ ] Polearm Extra Range
-- [ ] Sneak speed while crouching
-- [ ] Sneak vision cone adjustments
+- [X] Polearm Bonus Exp
+- [X] Polearm Armor
+- [x] Polearm Extra Range
+- [x] Sneak speed while crouching
+- [x] Sneak vision cone adjustments
+- [x] Debug and function test all 200 something possible variables
+- [x] add mining skill
 
 # Future tasks
-- [ ] Debug and function test all 200 something possible variables
 - [ ] add UX to display experience numbers
-- [ ] add mining skill
 - [ ] implement perk system for weapons
 - [ ] implement perk system for other skills
 - [ ] add heavy weapons skill
