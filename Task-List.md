@@ -17,9 +17,37 @@
 - [x] Debug and function test all 200 something possible variables
 - [x] add mining skill
 - [x] add UX to display experience numbers
+- [x] big taste test
 
 # Future tasks
-- [ ] big taste test
-- [ ] implement perk system for weapons and other skills
-- [ ] implement prestige system
-- [ ] add heavy weapons skill, sailing, then building, then agriculture, then cooking
+countless tasks, but most importantly
+- [ ] fix jump bug
+- [ ] fix jump fall damage experience
+- [ ] fix ascended issues
+- [ ] fix woodcutting bonus experience
+- [ ] add mining bonus experience
+- [ ] fix run speed experience difference
+- [ ] fix sneaking - add new effects(?)
+- [ ] fix sneaking - confirm danger level exp and show on GUI
+- [ ] fix bonus exp text to be blue
+- [ ] change swimming perk to regenerate stamina while in water
+- [ ] hunt similar skills for ideas to add
+- [ ] add final effect of woodcutting
+- [ ] add final effect of mining
+- [ ] add dodge skill? or change sword bonus exp
+- [ ] fix perk loading to ensure everything is kosher
+- [ ] fix polearm bonus experience
+- [ ] fix random sword stagger bug
+- [ ] compile list of actual creature loot drops
+- [ ] test real-world experience values every 10 levels
+- [ ] find new skill icons
+- [ ] add in cooking
+- [ ] add in sailing
+- [ ] add in construction
+- [ ] add in agriculture
+- [ ] figure out new skill perks
+- [ ] add in new skill GUI
+
+and finally, the big one
+
+- [ ] IMPLEMENT ALL PERKS!
