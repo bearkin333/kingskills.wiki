@@ -18,29 +18,40 @@
 - [x] add mining skill
 - [x] add UX to display experience numbers
 - [x] big taste test
+- [x] fix jump bug
+- [x] fix run equipment redux
+- [x] fix jump fall damage experience
+- [x] fix experience messages
+- [x] fix bonus exp text to be blue
+- [x] fix save bug
+- [x] fix ascended issues
+- [x] stamina cost to run tooltip wrong
+- [x] fix run speed experience difference
+- [x] fix jump tired factor
+- [x] fix random sword stagger bug
+- [x] fix perk loading to ensure everything is kosher
+- [x] fix woodcutting bonus experience
+- [x] refix jump experience
+- [x] fix drop table buff
+- [X] change swimming perk to regenerate stamina while in water
+- [x] fix double woodcutting exp
+- [x] woodcutting and mining and bow drop rate display wrong
 
 # Future tasks
 countless tasks, but most importantly
-- [ ] fix jump bug
-- [ ] fix run equipment redux
-- [ ] fix jump fall damage experience
-- [ ] fix ascended issues
-- [ ] fix woodcutting bonus experience
-- [ ] add mining bonus experience
-- [ ] fix run speed experience difference
+- [ ] swim xp too much, stats weird for level 0
+- [ ] jump tired mod display wrong
+- [ ] fix spear bonus exp
 - [ ] fix sneaking - add new effects(?)
 - [ ] fix sneaking - confirm danger level exp and show on GUI
-- [ ] fix bonus exp text to be blue
-- [ ] change swimming perk to regenerate stamina while in water
-- [ ] hunt similar skills for ideas to add
+- [ ] add mining bonus experience
+- [ ] fix pickaxe to ground exp
 - [ ] add final effect of woodcutting
 - [ ] add final effect of mining
 - [ ] add dodge skill? or change sword bonus exp
-- [ ] fix perk loading to ensure everything is kosher
 - [ ] fix polearm bonus experience
-- [ ] fix random sword stagger bug
 - [ ] compile list of actual creature loot drops
-- [ ] test real-world experience values every 10 levels
+- [ ] hunt similar skills for ideas to add
 - [ ] find new skill icons
 - [ ] add in cooking
 - [ ] add in sailing
