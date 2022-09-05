@@ -22,6 +22,7 @@
 # Future tasks
 countless tasks, but most importantly
 - [ ] fix jump bug
+- [ ] fix run equipment redux
 - [ ] fix jump fall damage experience
 - [ ] fix ascended issues
 - [ ] fix woodcutting bonus experience
