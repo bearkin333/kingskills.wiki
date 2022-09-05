@@ -36,22 +36,22 @@
 - [X] change swimming perk to regenerate stamina while in water
 - [x] fix double woodcutting exp
 - [x] woodcutting and mining and bow drop rate display wrong
+- [x] jump tired mod display wrong
+- [x] swim xp too much, stats weird for level 0
+- [X] fix sneaking - confirm danger level exp and show on GUI
+- [x] fix sneaking - add new effects(?)
+- [X] add final effect of woodcutting
+- [X] add final effect of mining
+- [x] hunt similar skills for ideas to add
+- [x] fix spear bonus exp
+- [x] fix pickaxe to ground exp
+- [x] fix polearm bonus experience
 
 # Future tasks
 countless tasks, but most importantly
-- [ ] swim xp too much, stats weird for level 0
-- [ ] jump tired mod display wrong
-- [ ] fix spear bonus exp
-- [ ] fix sneaking - add new effects(?)
-- [ ] fix sneaking - confirm danger level exp and show on GUI
-- [ ] add mining bonus experience
-- [ ] fix pickaxe to ground exp
-- [ ] add final effect of woodcutting
-- [ ] add final effect of mining
-- [ ] add dodge skill? or change sword bonus exp
-- [ ] fix polearm bonus experience
-- [ ] compile list of actual creature loot drops
-- [ ] hunt similar skills for ideas to add
+- [ ] add mining bonus experience. I want them to eat rocks
+- [ ] up damage to exp
+
 - [ ] find new skill icons
 - [ ] add in cooking
 - [ ] add in sailing
@@ -59,6 +59,7 @@ countless tasks, but most importantly
 - [ ] add in agriculture
 - [ ] figure out new skill perks
 - [ ] add in new skill GUI
+- [ ] make exp text scale from size
 
 and finally, the big one
 
