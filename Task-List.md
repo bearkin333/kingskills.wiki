@@ -46,19 +46,19 @@
 - [x] fix spear bonus exp
 - [x] fix pickaxe to ground exp
 - [x] fix polearm bonus experience
+- [x] up damage to exp
+- [x] find new skill icons
+- [x] add in new skill GUI
 
 # Future tasks
 countless tasks, but most importantly
 - [ ] add mining bonus experience. I want them to eat rocks
-- [ ] up damage to exp
 
-- [ ] find new skill icons
 - [ ] add in cooking
 - [ ] add in sailing
 - [ ] add in construction
 - [ ] add in agriculture
 - [ ] figure out new skill perks
-- [ ] add in new skill GUI
 - [ ] make exp text scale from size
 
 and finally, the big one
